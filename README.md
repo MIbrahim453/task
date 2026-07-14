@@ -64,8 +64,8 @@ npm run preview
 
 ## Other scripts
 
-| Script            | Description                          |
-| ----------------- | ------------------------------------ |
-| `pnpm lint`       | Run ESLint across the project        |
-| `pnpm format`     | Format files with Prettier           |
-| `pnpm build:dev`  | Build using the development mode     |
+| Script           | Description                      |
+| ---------------- | -------------------------------- |
+| `pnpm lint`      | Run ESLint across the project    |
+| `pnpm format`    | Format files with Prettier       |
+| `pnpm build:dev` | Build using the development mode |
