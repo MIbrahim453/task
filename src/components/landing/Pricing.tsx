@@ -108,7 +108,9 @@ function PricingCard({
               </motion.span>
             </AnimatePresence>
             {price !== "$0" && (
-              <span className="ml-1.5 text-xs text-muted-foreground">{period}</span>
+              <span className="ml-1 text-sm font-normal text-muted-foreground/80">
+                {period}
+              </span>
             )}
           </div>
 
@@ -180,9 +182,9 @@ export function Pricing() {
             plan.monthlyPrice === 0
               ? "$0"
               : isAnnual
-                ? `$${Math.round(plan.monthlyPrice * ANNUAL_DISCOUNT)}`
+                ? `$${Math.round(plan.monthlyPrice * 12 * ANNUAL_DISCOUNT)}`
                 : `$${plan.monthlyPrice}`;
-          const period = isAnnual ? "/user/month, billed annually" : "/user/month";
+          const period = isAnnual ? "/annual" : "/month";
 
           return (
             <motion.div
